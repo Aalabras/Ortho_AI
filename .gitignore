@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OrthoAI generated artifacts & clinical data
+recordings/
+processed_audio/
+transcripts/
+medical_reports/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.docx
