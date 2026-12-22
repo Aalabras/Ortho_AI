@@ -1,6 +1,6 @@
 # Ortho_AI — Clinical Speech-to-Report Assistant
 
-Research prototype that converts orthopedic consultations (60s recording or uploaded audio) into structured `.docx` clinical reports using **OpenAI Whisper** (`tiny`) and **google/flan-t5-large**.
+Research prototype that converts orthopedic consultations (60s recording or uploaded audio) into structured `.docx` clinical reports using **OpenAI Whisper** and **google/flan-t5-large**.
 
 ## Modules
 - `audio_processing.py`: Audio validation, optional PyAudio recording, and normalization (16 kHz mono WAV).
